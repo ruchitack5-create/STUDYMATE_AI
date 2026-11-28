@@ -1,0 +1,201 @@
+
+{
+  "branch": "Computer Science Engineering",
+  "code": "CSE",
+  "semesters": [
+    {
+      "semester": 1,
+      "year": 1,
+      "subjects": [
+        {
+          "id": "CSE101",
+          "name": "Programming Fundamentals",
+          "topics": [
+            {"id": "CSE101T1", "name": "Introduction to Programming", "difficulty": 2, "hours": 2, "prerequisites": []},
+            {"id": "CSE101T2", "name": "Variables and Data Types", "difficulty": 2, "hours": 3, "prerequisites": ["CSE101T1"]},
+            {"id": "CSE101T3", "name": "Operators and Expressions", "difficulty": 2, "hours": 3, "prerequisites": ["CSE101T2"]},
+            {"id": "CSE101T4", "name": "Conditional Statements", "difficulty": 3, "hours": 3, "prerequisites": ["CSE101T2"]},
+            {"id": "CSE101T5", "name": "Loops", "difficulty": 3, "hours": 4, "prerequisites": ["CSE101T4"]},
+            {"id": "CSE101T6", "name": "Functions", "difficulty": 3, "hours": 4, "prerequisites": ["CSE101T5"]}
+          ]
+        },
+        {
+          "id": "CSE102",
+          "name": "Engineering Mathematics",
+          "topics": [
+            {"id": "CSE102T1", "name": "Matrices", "difficulty": 3, "hours": 4, "prerequisites": []},
+            {"id": "CSE102T2", "name": "Differentiation", "difficulty": 3, "hours": 4, "prerequisites": []},
+            {"id": "CSE102T3", "name": "Integration", "difficulty": 4, "hours": 5, "prerequisites": ["CSE102T2"]}
+          ]
+        }
+      ]
+    },
+    {
+      "semester": 2,
+      "year": 1,
+      "subjects": [
+        {
+          "id": "CSE201",
+          "name": "Data Structures",
+          "topics": [
+            {"id": "CSE201T1", "name": "Arrays", "difficulty": 2, "hours": 3, "prerequisites": []},
+            {"id": "CSE201T2", "name": "Linked Lists", "difficulty": 3, "hours": 4, "prerequisites": ["CSE201T1"]},
+            {"id": "CSE201T3", "name": "Stacks", "difficulty": 3, "hours": 3, "prerequisites": ["CSE201T1"]},
+            {"id": "CSE201T4", "name": "Queues", "difficulty": 3, "hours": 3, "prerequisites": ["CSE201T1"]},
+            {"id": "CSE201T5", "name": "Trees", "difficulty": 4, "hours": 5, "prerequisites": ["CSE201T2"]},
+            {"id": "CSE201T6", "name": "Graphs", "difficulty": 5, "hours": 5, "prerequisites": ["CSE201T5"]}
+          ]
+        },
+        {
+          "id": "CSE202",
+          "name": "Object Oriented Programming",
+          "topics": [
+            {"id": "CSE202T1", "name": "Classes and Objects", "difficulty": 3, "hours": 3, "prerequisites": []},
+            {"id": "CSE202T2", "name": "Inheritance", "difficulty": 3, "hours": 4, "prerequisites": ["CSE202T1"]},
+            {"id": "CSE202T3", "name": "Polymorphism", "difficulty": 4, "hours": 4, "prerequisites": ["CSE202T2"]},
+            {"id": "CSE202T4", "name": "Exception Handling", "difficulty": 3, "hours": 3, "prerequisites": ["CSE202T1"]}
+          ]
+        }
+      ]
+    },
+    {
+      "semester": 3,
+      "year": 2,
+      "subjects": [
+        {
+          "id": "CSE301",
+          "name": "Database Management Systems",
+          "topics": [
+            {"id": "CSE301T1", "name": "Database Fundamentals", "difficulty": 2, "hours": 3, "prerequisites": []},
+            {"id": "CSE301T2", "name": "ER Model", "difficulty": 3, "hours": 3, "prerequisites": ["CSE301T1"]},
+            {"id": "CSE301T3", "name": "Relational Model", "difficulty": 3, "hours": 3, "prerequisites": ["CSE301T1"]},
+            {"id": "CSE301T4", "name": "SQL", "difficulty": 3, "hours": 4, "prerequisites": ["CSE301T3"]},
+            {"id": "CSE301T5", "name": "Normalization", "difficulty": 4, "hours": 4, "prerequisites": ["CSE301T3"]}
+          ]
+        },
+        {
+          "id": "CSE302",
+          "name": "Computer Organization",
+          "topics": [
+            {"id": "CSE302T1", "name": "Number Systems", "difficulty": 2, "hours": 3, "prerequisites": []},
+            {"id": "CSE302T2", "name": "Boolean Algebra", "difficulty": 3, "hours": 3, "prerequisites": ["CSE302T1"]},
+            {"id": "CSE302T3", "name": "Digital Logic", "difficulty": 3, "hours": 4, "prerequisites": ["CSE302T2"]},
+            {"id": "CSE302T4", "name": "Processor Architecture", "difficulty": 4, "hours": 4, "prerequisites": ["CSE302T3"]}
+          ]
+        }
+      ]
+    },
+    {
+      "semester": 4,
+      "year": 2,
+      "subjects": [
+        {
+          "id": "CSE401",
+          "name": "Operating Systems",
+          "topics": [
+            {"id": "CSE401T1", "name": "OS Fundamentals", "difficulty": 2, "hours": 3, "prerequisites": []},
+            {"id": "CSE401T2", "name": "Process Management", "difficulty": 4, "hours": 4, "prerequisites": ["CSE401T1"]},
+            {"id": "CSE401T3", "name": "CPU Scheduling", "difficulty": 4, "hours": 4, "prerequisites": ["CSE401T2"]},
+            {"id": "CSE401T4", "name": "Memory Management", "difficulty": 4, "hours": 4, "prerequisites": ["CSE401T1"]},
+            {"id": "CSE401T5", "name": "File Systems", "difficulty": 3, "hours": 3, "prerequisites": ["CSE401T1"]}
+          ]
+        },
+        {
+          "id": "CSE402",
+          "name": "Design and Analysis of Algorithms",
+          "topics": [
+            {"id": "CSE402T1", "name": "Algorithm Analysis", "difficulty": 3, "hours": 3, "prerequisites": []},
+            {"id": "CSE402T2", "name": "Sorting Algorithms", "difficulty": 3, "hours": 4, "prerequisites": ["CSE402T1"]},
+            {"id": "CSE402T3", "name": "Searching Algorithms", "difficulty": 2, "hours": 3, "prerequisites": ["CSE402T1"]},
+            {"id": "CSE402T4", "name": "Greedy Algorithms", "difficulty": 4, "hours": 4, "prerequisites": ["CSE402T2"]},
+            {"id": "CSE402T5", "name": "Dynamic Programming", "difficulty": 5, "hours": 5, "prerequisites": ["CSE402T2"]}
+          ]
+        }
+      ]
+    },
+    {
+      "semester": 5,
+      "year": 3,
+      "subjects": [
+        {
+          "id": "CSE501",
+          "name": "Computer Networks",
+          "topics": [
+            {"id": "CSE501T1", "name": "Network Fundamentals", "difficulty": 2, "hours": 3, "prerequisites": []},
+            {"id": "CSE501T2", "name": "OSI and TCP/IP Models", "difficulty": 3, "hours": 3, "prerequisites": ["CSE501T1"]},
+            {"id": "CSE501T3", "name": "IP Addressing", "difficulty": 4, "hours": 4, "prerequisites": ["CSE501T2"]},
+            {"id": "CSE501T4", "name": "Routing and Switching", "difficulty": 4, "hours": 4, "prerequisites": ["CSE501T3"]}
+          ]
+        },
+        {
+          "id": "CSE502",
+          "name": "Software Engineering",
+          "topics": [
+            {"id": "CSE502T1", "name": "Software Development Life Cycle", "difficulty": 2, "hours": 3, "prerequisites": []},
+            {"id": "CSE502T2", "name": "Software Requirements", "difficulty": 3, "hours": 3, "prerequisites": ["CSE502T1"]},
+            {"id": "CSE502T3", "name": "Software Design", "difficulty": 4, "hours": 4, "prerequisites": ["CSE502T2"]},
+            {"id": "CSE502T4", "name": "Software Testing", "difficulty": 3, "hours": 3, "prerequisites": ["CSE502T3"]}
+          ]
+        }
+      ]
+    },
+    {
+      "semester": 6,
+      "year": 3,
+      "subjects": [
+        {
+          "id": "CSE601",
+          "name": "Compiler Design",
+          "topics": [
+            {"id": "CSE601T1", "name": "Compiler Fundamentals", "difficulty": 3, "hours": 3, "prerequisites": []},
+            {"id": "CSE601T2", "name": "Lexical Analysis", "difficulty": 4, "hours": 4, "prerequisites": ["CSE601T1"]},
+            {"id": "CSE601T3", "name": "Syntax Analysis", "difficulty": 4, "hours": 4, "prerequisites": ["CSE601T2"]},
+            {"id": "CSE601T4", "name": "Code Generation", "difficulty": 5, "hours": 4, "prerequisites": ["CSE601T3"]}
+          ]
+        },
+        {
+          "id": "CSE602",
+          "name": "Theory of Computation",
+          "topics": [
+            {"id": "CSE602T1", "name": "Finite Automata", "difficulty": 3, "hours": 4, "prerequisites": []},
+            {"id": "CSE602T2", "name": "Regular Expressions", "difficulty": 3, "hours": 3, "prerequisites": ["CSE602T1"]},
+            {"id": "CSE602T3", "name": "Context Free Grammars", "difficulty": 4, "hours": 4, "prerequisites": ["CSE602T1"]},
+            {"id": "CSE602T4", "name": "Turing Machines", "difficulty": 5, "hours": 4, "prerequisites": ["CSE602T3"]}
+          ]
+        }
+      ]
+    },
+    {
+      "semester": 7,
+      "year": 4,
+      "subjects": [
+        {
+          "id": "CSE701",
+          "name": "Artificial Intelligence",
+          "topics": [
+            {"id": "CSE701T1", "name": "Introduction to AI", "difficulty": 2, "hours": 3, "prerequisites": []},
+            {"id": "CSE701T2", "name": "Search Algorithms", "difficulty": 4, "hours": 4, "prerequisites": ["CSE701T1"]},
+            {"id": "CSE701T3", "name": "Knowledge Representation", "difficulty": 4, "hours": 4, "prerequisites": ["CSE701T1"]},
+            {"id": "CSE701T4", "name": "Machine Learning Basics", "difficulty": 4, "hours": 5, "prerequisites": ["CSE701T1"]}
+          ]
+        }
+      ]
+    },
+    {
+      "semester": 8,
+      "year": 4,
+      "subjects": [
+        {
+          "id": "CSE801",
+          "name": "Major Project",
+          "topics": [
+            {"id": "CSE801T1", "name": "Problem Identification", "difficulty": 3, "hours": 4, "prerequisites": []},
+            {"id": "CSE801T2", "name": "System Design", "difficulty": 4, "hours": 6, "prerequisites": ["CSE801T1"]},
+            {"id": "CSE801T3", "name": "Implementation", "difficulty": 5, "hours": 10, "prerequisites": ["CSE801T2"]},
+            {"id": "CSE801T4", "name": "Testing and Documentation", "difficulty": 4, "hours": 5, "prerequisites": ["CSE801T3"]}
+          ]
+        }
+      ]
+    }
+  ]
+}
