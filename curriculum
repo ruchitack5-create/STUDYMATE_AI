@@ -1,0 +1,58 @@
+SAMPLE_CURRICULUM = [
+    # OOPS with Java
+    {"subject": "OOPS with Java", "topic": "Java Basics", "difficulty": 1, "hours": 2, "prerequisites": [], "status": "Not Started"},
+    {"subject": "OOPS with Java", "topic": "Classes and Objects", "difficulty": 2, "hours": 3, "prerequisites": ["Java Basics"], "status": "Not Started"},
+    {"subject": "OOPS with Java", "topic": "Constructors and Methods", "difficulty": 2, "hours": 2, "prerequisites": ["Classes and Objects"], "status": "Not Started"},
+    {"subject": "OOPS with Java", "topic": "Inheritance", "difficulty": 3, "hours": 3, "prerequisites": ["Classes and Objects"], "status": "Not Started"},
+    {"subject": "OOPS with Java", "topic": "Polymorphism", "difficulty": 3, "hours": 3, "prerequisites": ["Inheritance"], "status": "Not Started"},
+    {"subject": "OOPS with Java", "topic": "Abstraction and Encapsulation", "difficulty": 3, "hours": 3, "prerequisites": ["Classes and Objects"], "status": "Not Started"},
+    {"subject": "OOPS with Java", "topic": "Exception Handling", "difficulty": 2, "hours": 2, "prerequisites": ["Java Basics"], "status": "Not Started"},
+
+    # FDS
+    {"subject": "FDS", "topic": "Introduction to Data Structures", "difficulty": 1, "hours": 2, "prerequisites": [], "status": "Not Started"},
+    {"subject": "FDS", "topic": "Arrays", "difficulty": 2, "hours": 3, "prerequisites": ["Introduction to Data Structures"], "status": "Not Started"},
+    {"subject": "FDS", "topic": "Stacks", "difficulty": 2, "hours": 3, "prerequisites": ["Arrays"], "status": "Not Started"},
+    {"subject": "FDS", "topic": "Queues", "difficulty": 2, "hours": 3, "prerequisites": ["Arrays"], "status": "Not Started"},
+    {"subject": "FDS", "topic": "Linked Lists", "difficulty": 3, "hours": 4, "prerequisites": ["Arrays"], "status": "Not Started"},
+    {"subject": "FDS", "topic": "Trees", "difficulty": 4, "hours": 4, "prerequisites": ["Linked Lists"], "status": "Not Started"},
+
+    # DSA
+    {"subject": "DSA", "topic": "Algorithm Analysis", "difficulty": 2, "hours": 3, "prerequisites": [], "status": "Not Started"},
+    {"subject": "DSA", "topic": "Searching Algorithms", "difficulty": 2, "hours": 2, "prerequisites": ["Algorithm Analysis"], "status": "Not Started"},
+    {"subject": "DSA", "topic": "Sorting Algorithms", "difficulty": 3, "hours": 4, "prerequisites": ["Algorithm Analysis"], "status": "Not Started"},
+    {"subject": "DSA", "topic": "Recursion", "difficulty": 3, "hours": 3, "prerequisites": ["Algorithm Analysis"], "status": "Not Started"},
+    {"subject": "DSA", "topic": "Trees and Graphs", "difficulty": 4, "hours": 5, "prerequisites": ["Recursion"], "status": "Not Started"},
+    {"subject": "DSA", "topic": "Dynamic Programming", "difficulty": 5, "hours": 5, "prerequisites": ["Recursion"], "status": "Not Started"},
+
+    # Embedded Systems
+    {"subject": "Embedded Systems", "topic": "Introduction to Embedded Systems", "difficulty": 1, "hours": 2, "prerequisites": [], "status": "Not Started"},
+    {"subject": "Embedded Systems", "topic": "Microcontrollers and Microprocessors", "difficulty": 2, "hours": 3, "prerequisites": ["Introduction to Embedded Systems"], "status": "Not Started"},
+    {"subject": "Embedded Systems", "topic": "8051 Architecture", "difficulty": 3, "hours": 4, "prerequisites": ["Microcontrollers and Microprocessors"], "status": "Not Started"},
+    {"subject": "Embedded Systems", "topic": "Embedded C Programming", "difficulty": 3, "hours": 4, "prerequisites": ["Microcontrollers and Microprocessors"], "status": "Not Started"},
+    {"subject": "Embedded Systems", "topic": "Sensors and Interfacing", "difficulty": 3, "hours": 3, "prerequisites": ["8051 Architecture"], "status": "Not Started"},
+    {"subject": "Embedded Systems", "topic": "Embedded Communication Protocols", "difficulty": 4, "hours": 4, "prerequisites": ["Sensors and Interfacing"], "status": "Not Started"},
+
+    # DDCO
+    {"subject": "DDCO", "topic": "Number Systems", "difficulty": 2, "hours": 3, "prerequisites": [], "status": "Not Started"},
+    {"subject": "DDCO", "topic": "Boolean Algebra", "difficulty": 2, "hours": 3, "prerequisites": ["Number Systems"], "status": "Not Started"},
+    {"subject": "DDCO", "topic": "Logic Gates", "difficulty": 2, "hours": 2, "prerequisites": ["Boolean Algebra"], "status": "Not Started"},
+    {"subject": "DDCO", "topic": "Combinational Circuits", "difficulty": 3, "hours": 4, "prerequisites": ["Logic Gates"], "status": "Not Started"},
+    {"subject": "DDCO", "topic": "Sequential Circuits", "difficulty": 3, "hours": 4, "prerequisites": ["Logic Gates"], "status": "Not Started"},
+    {"subject": "DDCO", "topic": "Computer Organization", "difficulty": 4, "hours": 4, "prerequisites": ["Number Systems"], "status": "Not Started"},
+
+    # MATHEMATICS
+    {"subject": "MATHEMATICS", "topic": "Matrices", "difficulty": 2, "hours": 3, "prerequisites": [], "status": "Not Started"},
+    {"subject": "MATHEMATICS", "topic": "Differential Calculus", "difficulty": 3, "hours": 4, "prerequisites": [], "status": "Not Started"},
+    {"subject": "MATHEMATICS", "topic": "Integral Calculus", "difficulty": 3, "hours": 4, "prerequisites": ["Differential Calculus"], "status": "Not Started"},
+    {"subject": "MATHEMATICS", "topic": "Differential Equations", "difficulty": 4, "hours": 4, "prerequisites": ["Differential Calculus"], "status": "Not Started"},
+    {"subject": "MATHEMATICS", "topic": "Probability", "difficulty": 3, "hours": 3, "prerequisites": [], "status": "Not Started"},
+    {"subject": "MATHEMATICS", "topic": "Statistics", "difficulty": 3, "hours": 3, "prerequisites": ["Probability"], "status": "Not Started"},
+
+    # PAI
+    {"subject": "PAI", "topic": "Introduction to Artificial Intelligence", "difficulty": 1, "hours": 2, "prerequisites": [], "status": "Not Started"},
+    {"subject": "PAI", "topic": "Intelligent Agents", "difficulty": 2, "hours": 3, "prerequisites": ["Introduction to Artificial Intelligence"], "status": "Not Started"},
+    {"subject": "PAI", "topic": "Problem Solving and Search", "difficulty": 3, "hours": 4, "prerequisites": ["Intelligent Agents"], "status": "Not Started"},
+    {"subject": "PAI", "topic": "Knowledge Representation", "difficulty": 3, "hours": 3, "prerequisites": ["Introduction to Artificial Intelligence"], "status": "Not Started"},
+    {"subject": "PAI", "topic": "Reasoning and Inference", "difficulty": 4, "hours": 4, "prerequisites": ["Knowledge Representation"], "status": "Not Started"},
+    {"subject": "PAI", "topic": "Machine Learning Fundamentals", "difficulty": 4, "hours": 4, "prerequisites": ["Problem Solving and Search"], "status": "Not Started"}
+]
