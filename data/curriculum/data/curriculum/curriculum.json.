@@ -1,0 +1,540 @@
+
+{
+  "database_name": "STUDYMATE AI Engineering Curriculum",
+  "version": "1.0",
+  "syllabus_type": "General",
+  "coverage": {
+    "education_level": "Engineering",
+    "years": [1, 2, 3, 4],
+    "semesters": [1, 2, 3, 4, 5, 6, 7, 8]
+  },
+  "common_subjects": [
+    {
+      "subject_id": "ENG101",
+      "subject_name": "Engineering Mathematics",
+      "core_topics": [
+        "Differential Calculus",
+        "Integral Calculus",
+        "Differential Equations",
+        "Linear Algebra",
+        "Matrices",
+        "Probability and Statistics",
+        "Numerical Methods"
+      ]
+    },
+    {
+      "subject_id": "ENG102",
+      "subject_name": "Engineering Physics",
+      "core_topics": [
+        "Mechanics",
+        "Waves and Oscillations",
+        "Optics",
+        "Electromagnetism",
+        "Quantum Physics",
+        "Semiconductor Physics"
+      ]
+    },
+    {
+      "subject_id": "ENG103",
+      "subject_name": "Engineering Chemistry",
+      "core_topics": [
+        "Atomic Structure",
+        "Chemical Bonding",
+        "Electrochemistry",
+        "Corrosion",
+        "Polymers",
+        "Nanomaterials"
+      ]
+    },
+    {
+      "subject_id": "ENG104",
+      "subject_name": "Programming Fundamentals",
+      "core_topics": [
+        "Programming Basics",
+        "Variables and Data Types",
+        "Conditional Statements",
+        "Loops",
+        "Functions",
+        "Arrays",
+        "File Handling"
+      ]
+    },
+    {
+      "subject_id": "ENG105",
+      "subject_name": "Environmental Studies",
+      "core_topics": [
+        "Ecosystems",
+        "Natural Resources",
+        "Biodiversity",
+        "Pollution",
+        "Climate Change",
+        "Sustainable Development"
+      ]
+    }
+  ],
+  "branches": {
+    "CSE": {
+      "branch_name": "Computer Science and Engineering",
+      "subjects": [
+        {
+          "subject_name": "Data Structures and Algorithms",
+          "core_topics": [
+            "Arrays",
+            "Linked Lists",
+            "Stacks",
+            "Queues",
+            "Trees",
+            "Graphs",
+            "Sorting",
+            "Searching",
+            "Algorithm Complexity"
+          ]
+        },
+        {
+          "subject_name": "Database Management Systems",
+          "core_topics": [
+            "Database Concepts",
+            "ER Models",
+            "Relational Model",
+            "SQL",
+            "Normalization",
+            "Transactions",
+            "Concurrency Control"
+          ]
+        },
+        {
+          "subject_name": "Operating Systems",
+          "core_topics": [
+            "Process Management",
+            "CPU Scheduling",
+            "Threads",
+            "Memory Management",
+            "Deadlocks",
+            "File Systems"
+          ]
+        },
+        {
+          "subject_name": "Computer Networks",
+          "core_topics": [
+            "Network Models",
+            "OSI Model",
+            "TCP/IP",
+            "IP Addressing",
+            "Routing",
+            "Transport Layer",
+            "Network Security"
+          ]
+        },
+        {
+          "subject_name": "Software Engineering",
+          "core_topics": [
+            "Software Development Life Cycle",
+            "Requirements Analysis",
+            "Software Design",
+            "Testing",
+            "Agile Methodology",
+            "Project Management"
+          ]
+        }
+      ]
+    },
+    "AIML": {
+      "branch_name": "Artificial Intelligence and Machine Learning",
+      "subjects": [
+        {
+          "subject_name": "Python Programming",
+          "core_topics": [
+            "Python Basics",
+            "Data Types",
+            "Conditional Statements",
+            "Loops",
+            "Functions",
+            "Object Oriented Programming",
+            "File Handling"
+          ]
+        },
+        {
+          "subject_name": "Mathematics for AI",
+          "core_topics": [
+            "Linear Algebra",
+            "Matrices",
+            "Calculus",
+            "Probability",
+            "Statistics",
+            "Optimization"
+          ]
+        },
+        {
+          "subject_name": "Machine Learning",
+          "core_topics": [
+            "Introduction to Machine Learning",
+            "Supervised Learning",
+            "Unsupervised Learning",
+            "Regression",
+            "Classification",
+            "Clustering",
+            "Model Evaluation"
+          ]
+        },
+        {
+          "subject_name": "Deep Learning",
+          "core_topics": [
+            "Artificial Neural Networks",
+            "Activation Functions",
+            "Backpropagation",
+            "Convolutional Neural Networks",
+            "Recurrent Neural Networks",
+            "Transformers"
+          ]
+        },
+        {
+          "subject_name": "Data Science",
+          "core_topics": [
+            "Data Collection",
+            "Data Cleaning",
+            "Data Visualization",
+            "Pandas",
+            "NumPy",
+            "Exploratory Data Analysis"
+          ]
+        },
+        {
+          "subject_name": "Natural Language Processing",
+          "core_topics": [
+            "Text Processing",
+            "Tokenization",
+            "Word Embeddings",
+            "Language Models",
+            "Sentiment Analysis",
+            "Text Classification"
+          ]
+        }
+      ]
+    },
+    "ISE": {
+      "branch_name": "Information Science and Engineering",
+      "subjects": [
+        {
+          "subject_name": "Web Technologies",
+          "core_topics": [
+            "HTML",
+            "CSS",
+            "JavaScript",
+            "Frontend Development",
+            "Backend Development",
+            "Web APIs"
+          ]
+        },
+        {
+          "subject_name": "Database Systems",
+          "core_topics": [
+            "Database Design",
+            "SQL",
+            "Normalization",
+            "Transactions",
+            "Database Security"
+          ]
+        },
+        {
+          "subject_name": "Data Structures",
+          "core_topics": [
+            "Arrays",
+            "Linked Lists",
+            "Stacks",
+            "Queues",
+            "Trees",
+            "Graphs"
+          ]
+        }
+      ]
+    },
+    "ECE": {
+      "branch_name": "Electronics and Communication Engineering",
+      "subjects": [
+        {
+          "subject_name": "Digital Electronics",
+          "core_topics": [
+            "Number Systems",
+            "Boolean Algebra",
+            "Logic Gates",
+            "Combinational Circuits",
+            "Sequential Circuits",
+            "Counters",
+            "Registers"
+          ]
+        },
+        {
+          "subject_name": "Analog Electronics",
+          "core_topics": [
+            "Diodes",
+            "Transistors",
+            "Amplifiers",
+            "Operational Amplifiers",
+            "Oscillators"
+          ]
+        },
+        {
+          "subject_name": "Signals and Systems",
+          "core_topics": [
+            "Continuous Signals",
+            "Discrete Signals",
+            "Fourier Series",
+            "Fourier Transform",
+            "Laplace Transform",
+            "Z Transform"
+          ]
+        },
+        {
+          "subject_name": "Communication Systems",
+          "core_topics": [
+            "Amplitude Modulation",
+            "Frequency Modulation",
+            "Digital Modulation",
+            "Transmitters",
+            "Receivers",
+            "Communication Channels"
+          ]
+        }
+      ]
+    },
+    "EEE": {
+      "branch_name": "Electrical and Electronics Engineering",
+      "subjects": [
+        {
+          "subject_name": "Electrical Circuit Theory",
+          "core_topics": [
+            "Ohms Law",
+            "Kirchhoffs Laws",
+            "Network Theorems",
+            "AC Circuits",
+            "Resonance",
+            "Transient Analysis"
+          ]
+        },
+        {
+          "subject_name": "Electrical Machines",
+          "core_topics": [
+            "Transformers",
+            "DC Machines",
+            "Induction Motors",
+            "Synchronous Machines"
+          ]
+        },
+        {
+          "subject_name": "Power Systems",
+          "core_topics": [
+            "Power Generation",
+            "Transmission",
+            "Distribution",
+            "Protection Systems",
+            "Renewable Energy"
+          ]
+        },
+        {
+          "subject_name": "Control Systems",
+          "core_topics": [
+            "Transfer Functions",
+            "Block Diagrams",
+            "System Stability",
+            "Root Locus",
+            "Frequency Response"
+          ]
+        }
+      ]
+    },
+    "ME": {
+      "branch_name": "Mechanical Engineering",
+      "subjects": [
+        {
+          "subject_name": "Engineering Mechanics",
+          "core_topics": [
+            "Force Systems",
+            "Equilibrium",
+            "Friction",
+            "Centroid",
+            "Moment of Inertia",
+            "Dynamics"
+          ]
+        },
+        {
+          "subject_name": "Thermodynamics",
+          "core_topics": [
+            "Basic Concepts",
+            "Laws of Thermodynamics",
+            "Properties of Pure Substances",
+            "Heat Engines",
+            "Entropy",
+            "Power Cycles"
+          ]
+        },
+        {
+          "subject_name": "Fluid Mechanics",
+          "core_topics": [
+            "Fluid Properties",
+            "Fluid Statics",
+            "Fluid Dynamics",
+            "Bernoulli Equation",
+            "Pipe Flow",
+            "Boundary Layers"
+          ]
+        },
+        {
+          "subject_name": "Manufacturing Technology",
+          "core_topics": [
+            "Casting",
+            "Welding",
+            "Machining",
+            "Forming Processes",
+            "Additive Manufacturing"
+          ]
+        }
+      ]
+    },
+    "CIVIL": {
+      "branch_name": "Civil Engineering",
+      "subjects": [
+        {
+          "subject_name": "Structural Engineering",
+          "core_topics": [
+            "Stress and Strain",
+            "Beams",
+            "Columns",
+            "Trusses",
+            "Bending Moment",
+            "Shear Force"
+          ]
+        },
+        {
+          "subject_name": "Surveying",
+          "core_topics": [
+            "Chain Surveying",
+            "Compass Surveying",
+            "Levelling",
+            "Theodolite",
+            "Total Station",
+            "GPS Surveying"
+          ]
+        },
+        {
+          "subject_name": "Geotechnical Engineering",
+          "core_topics": [
+            "Soil Properties",
+            "Soil Classification",
+            "Permeability",
+            "Compaction",
+            "Shear Strength",
+            "Foundation Engineering"
+          ]
+        },
+        {
+          "subject_name": "Transportation Engineering",
+          "core_topics": [
+            "Highway Planning",
+            "Geometric Design",
+            "Pavement Materials",
+            "Traffic Engineering",
+            "Railway Engineering"
+          ]
+        }
+      ]
+    },
+    "CHEMICAL": {
+      "branch_name": "Chemical Engineering",
+      "subjects": [
+        {
+          "subject_name": "Chemical Process Principles",
+          "core_topics": [
+            "Material Balances",
+            "Energy Balances",
+            "Stoichiometry",
+            "Gas Laws"
+          ]
+        },
+        {
+          "subject_name": "Heat Transfer",
+          "core_topics": [
+            "Conduction",
+            "Convection",
+            "Radiation",
+            "Heat Exchangers"
+          ]
+        },
+        {
+          "subject_name": "Mass Transfer",
+          "core_topics": [
+            "Diffusion",
+            "Absorption",
+            "Distillation",
+            "Extraction",
+            "Adsorption"
+          ]
+        }
+      ]
+    },
+    "BIOTECH": {
+      "branch_name": "Biotechnology Engineering",
+      "subjects": [
+        {
+          "subject_name": "Cell Biology",
+          "core_topics": [
+            "Cell Structure",
+            "Cell Organelles",
+            "Cell Division",
+            "Cell Signalling"
+          ]
+        },
+        {
+          "subject_name": "Genetics",
+          "core_topics": [
+            "DNA",
+            "RNA",
+            "Gene Expression",
+            "Inheritance",
+            "Genetic Engineering"
+          ]
+        },
+        {
+          "subject_name": "Bioprocess Engineering",
+          "core_topics": [
+            "Bioreactors",
+            "Fermentation",
+            "Enzyme Technology",
+            "Downstream Processing"
+          ]
+        }
+      ]
+    },
+    "AEROSPACE": {
+      "branch_name": "Aerospace Engineering",
+      "subjects": [
+        {
+          "subject_name": "Aerodynamics",
+          "core_topics": [
+            "Fluid Flow",
+            "Lift and Drag",
+            "Airfoils",
+            "Compressible Flow"
+          ]
+        },
+        {
+          "subject_name": "Aircraft Structures",
+          "core_topics": [
+            "Structural Loads",
+            "Stress Analysis",
+            "Aircraft Materials",
+            "Structural Design"
+          ]
+        },
+        {
+          "subject_name": "Propulsion",
+          "core_topics": [
+            "Jet Engines",
+            "Rocket Propulsion",
+            "Combustion",
+            "Thrust"
+          ]
+        }
+      ]
+    }
+  }
+}
