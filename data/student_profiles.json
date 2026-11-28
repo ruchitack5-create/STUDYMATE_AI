@@ -1,0 +1,20 @@
+{
+  "students": [
+    {
+      "student_id": "STU001",
+      "daily_available_hours": 4,
+      "study_days_per_week": 6,
+      "exam_days_remaining": 20,
+      "learning_goal": "Complete syllabus",
+      "learning_style": "Visual"
+    },
+    {
+      "student_id": "STU002",
+      "daily_available_hours": 2,
+      "study_days_per_week": 5,
+      "exam_days_remaining": 10,
+      "learning_goal": "Exam preparation",
+      "learning_style": "Practical"
+    }
+  ]
+}
