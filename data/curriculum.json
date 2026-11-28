@@ -1,0 +1,48 @@
+{
+  "course": "Engineering",
+  "semester": 3,
+  "subjects": [
+    {
+      "subject_name": "Python Programming",
+      "topics": [
+        {
+          "id": "P01",
+          "name": "Python Basics",
+          "difficulty": 2,
+          "hours": 2,
+          "importance": 80,
+          "prerequisites": []
+        },
+        {
+          "id": "P02",
+          "name": "Conditional Statements",
+          "difficulty": 3,
+          "hours": 3,
+          "importance": 85,
+          "prerequisites": ["P01"]
+        },
+        {
+          "id": "P03",
+          "name": "Functions",
+          "difficulty": 4,
+          "hours": 3,
+          "importance": 90,
+          "prerequisites": ["P02"]
+        }
+      ]
+    },
+    {
+      "subject_name": "Mathematics",
+      "topics": [
+        {
+          "id": "M01",
+          "name": "Matrices",
+          "difficulty": 3,
+          "hours": 3,
+          "importance": 85,
+          "prerequisites": []
+        }
+      ]
+    }
+  ]
+}
